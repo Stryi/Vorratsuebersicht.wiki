@@ -1,6 +1,4 @@
-﻿
-
-Befinden sich im Verzeichnis der SD Karte mehrere Datenbanken,
+﻿Befinden sich im Verzeichnis der SD Karte mehrere Datenbanken,
 so kommt beim Starten der App eine Auswahl der Datenbanken.
 
 ![](Pictures/Datenbank-Auswahl.png)
