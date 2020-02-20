@@ -7,10 +7,10 @@ jedoch vom Android verweigert.
 
 ![](Pictures/Fehler_beim_Zugriff_auf_die_Datenbank_Bild01.png)
 
-### Lösung:
+### LÃ¶sung:
 
 Erlauben Sie beim Starten der Anwendung den Zugriff auf die SD Karte.
-Sollte die Frage nicht (mehr) kommen, weil "[X] nicht mehr fragen" ausgewählt wurde,
+Sollte die Frage nicht (mehr) kommen, weil "[X] nicht mehr fragen" ausgewÃ¤hlt wurde,
 so kann die Anwendung deinstalliert und wieder neu installiert werden.
 
 ![](Pictures/Fehler_beim_Zugriff_auf_die_Datenbank_Bild02.png)
