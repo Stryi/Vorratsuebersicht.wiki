@@ -1,5 +1,3 @@
-## Daten auf ein neues Smartphone übernehmen
-
 Wo sich die Datenbank befinden, können Sie in der App sehen, 
 wenn Sie auf das "Zahnrad" klicken. Oben wir dann das Pfad angezeigt.
 Dort können Sie auch Backup erstellen oder zurückspielen.
