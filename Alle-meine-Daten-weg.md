@@ -1,4 +1,4 @@
-﻿## Habe die App gerade installiert, jetzt sind alle meine Daten weg
+﻿### Habe die App gerade installiert, jetzt sind alle meine Daten weg
 
 Gelegentlich melden sich Benutzer, die nach der Installation und dem (stundenlangen) Eingeben
 der Daten feststelle, dass alle ihre Daten weg sind. 
