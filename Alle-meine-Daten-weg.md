@@ -5,7 +5,7 @@ der Daten feststelle, dass alle ihre Daten weg sind.
 
 Den Grund für den Fehler konnte ich bis jetzt nicht finden.
 Dafür habe ich aber gewisse Vorkehrung getroffen,
-so einen Fall zu entdecken und die Daten zu wiederherstellen.
+so einen Fall zu entdecken und die Daten wiederherzustellen.
 
 ### (Vermuteter) Verlauf des "Datengaus"
 
@@ -21,7 +21,7 @@ Nach dem Start der App in die Einstellungen wechseln ("Zahnrad" rechts oben)
 
 ![](Pictures/Alle-meine-Daten-weg-01.png)
 
-Danach muss die Option "Benutze Applikationsverzeichnis statt SD-Karte" aktiviert werden.
+Danach die Option "Benutze Applikationsverzeichnis statt SD-Karte" aktivieren.
 
 ![](Pictures/Alle-meine-Daten-weg-02.png)
 
