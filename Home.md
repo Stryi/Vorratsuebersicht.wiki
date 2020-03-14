@@ -5,6 +5,11 @@
 * [Mehrere Datenbanken betreiben](Mehrere-Datenbanken-betreiben)
 * [Mindestmenge](Mindestmenge)
 
+### FAQ's
+
+* [Nach der Installation sind alle meine Daten weg](Alle-meine-Daten-weg)
+
+
 ### Tips und Tricks
 
 **Erweitere Suchoptionen**
