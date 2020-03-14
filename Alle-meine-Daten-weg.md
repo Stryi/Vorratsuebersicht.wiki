@@ -3,10 +3,11 @@
 Gelegentlich melden sich Benutzer, die nach der Installation und dem (stundenlangen) Eingeben
 der Daten feststelle, dass alle ihre Daten weg sind. 
 
-Den Grund für den Fehler konnte ich bis jetzt nicht finden und auch nicht nachvollziehen,
-aber ich habe gewisse Vorkehrung gemacht, so einen Fall zu entdecken und die Daten zu wiederherstellen.
+Den Grund für den Fehler konnte ich bis jetzt nicht finden.
+Dafür habe ich aber gewisse Vorkehrung getroffen,
+so einen Fall zu entdecken und die Daten zu wiederherstellen.
 
-#### (Vermuteter) Verlauf des "Datengaus"
+### (Vermuteter) Verlauf des "Datengaus"
 
 Die App speichert ihre Daten zuerst im Anwendungsverzeichnis.
 Erst wenn sie Zugriff auf die SD Karte hat (z.B. nach dem ersten Foto),
