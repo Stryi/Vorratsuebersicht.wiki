@@ -33,13 +33,14 @@ Ist die Datenbank nich leer, so kommt die Meldung...
 
 ![](Pictures/Alle-meine-Daten-weg-03.png)
 
-Mit "Ja" werden jetzt die Daten aus der Datenbank im Applikationsverzeichnis
-auf die SD Karte übertragen.
+Mit "Ja" wird jetzt die Datenbank vom Applikationsverzeichnis
+auf die SD Karte kopiert.
 
-Falls nicht, so sind bereits weitere Daten auf der SD Karte erfasst.
+Falls die Meldung nicht kommt, so sind bereits zusätzliche Daten auf der SD Karte erfasst.
 Diese müssen dann alle gelöscht werden. Nur wenn die Datenbank auf der SD Karte
 keine Daten mehr enthält, so kommt die obere Meldung zum Übernehmen der Date.
-Dann aber auch mit "Ja" antworten.
+Beenden Sie dann wieder die App richtig und starten Sie diese erneut.
+Die Meldung bestätigen Sie mit "Ja".
 
 
 
