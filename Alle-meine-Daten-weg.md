@@ -12,7 +12,7 @@ Die App speichert ihre Daten zuerst im Anwendungsverzeichnis.
 Erst wenn sie Zugriff auf die SD Karte hat (z.B. nach dem ersten Foto),
 kopiert die App die Datenbank auf die SD Karte.
 Vermutlich passiert dabei ein Fehler. Die Daten bleiben im Anwendungsverzeichnis,
-die Anwendung öffnet aber die (leere) Datenbank auf der SD Karte.
+die App öffnet aber die (leere) Datenbank auf der SD Karte.
 
 ### Sind meine Daten noch zu retten?
 
