@@ -25,23 +25,24 @@ Danach die Option "Benutze Applikationsverzeichnis statt SD-Karte" aktivieren.
 
 ![](Pictures/Alle-meine-Daten-weg-02.png)
 
-Wenn jetzt zurück zur Hauptmaske gewechselt wird, muss geprüft werden,
-ob die Daten jetzt wieder da sind. Ist das der Fall, so hat man gute Chancen.
+Wenn jetzt zurück zur Hauptmaske gewechselt wird
+und die Daten jetzt wieder da sind, so hat man gute Chancen.
 
-Beenden Sie die App richtig (d.h. mit einem Wisch) und starten sie die neu.
+Die App jetzt richtig beenden (d.h. mit einem Wisch) und neu starten.
 Damit wird standardmäßig die Datenbank auf der SD Karte geöffnet.
-Ist die Datenbank nicht leer, so kommt die Meldung...
+Ist die Datenbank auf der SD Karte leer, so kommt die Meldung...
 
 ![](Pictures/Alle-meine-Daten-weg-03.png)
 
 Mit "Ja" wird jetzt die Datenbank vom Applikationsverzeichnis
 auf die SD Karte kopiert.
 
-Falls die Meldung nicht kommt, so sind bereits zusätzliche Daten auf der SD Karte erfasst.
-Diese müssen dann alle gelöscht werden. Nur wenn die Datenbank auf der SD Karte
-keine Daten mehr enthält, so kommt die obere Meldung zum Übernehmen der Date.
-Beenden Sie dann wieder die App richtig und starten Sie diese erneut.
-Die Meldung bestätigen Sie mit "Ja".
+Falls die Meldung nicht kommt, so sind bereits zusätzliche Daten
+auf der SD Karte erfasst. Diese müssen dann alle gelöscht werden.
+Nur wenn die Datenbank auf der SD Karte keine Daten mehr enthält,
+so kommt die obere Meldung zum Übernehmen der Daten.
+Dazu muss die App wieder richtig beendet und wieder neu gestartet werden.
+Die Meldung muss dann mit "Ja" beantwortet werden.
 
 
 
