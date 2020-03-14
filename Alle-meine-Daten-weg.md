@@ -1,7 +1,7 @@
 ﻿### Habe die App gerade installiert, jetzt sind alle meine Daten weg
 
 Gelegentlich melden sich Benutzer, die nach der Installation und dem (stundenlangen) Eingeben
-der Daten feststelle, dass alle ihre Daten weg sind. 
+der Daten feststelle, dass alle ihre Daten (z.B. am nächsten Tag) weg sind.
 
 Den Grund für den Fehler konnte ich bis jetzt nicht finden.
 Dafür habe ich aber gewisse Vorkehrung getroffen,
@@ -30,7 +30,7 @@ ob die Daten jetzt wieder da sind. Ist das der Fall, so hat man gute Chancen.
 
 Beenden Sie die App richtig (d.h. mit einem Wisch) und starten sie die neu.
 Damit wird standardmäßig die Datenbank auf der SD Karte geöffnet.
-Ist die Datenbank nich leer, so kommt die Meldung...
+Ist die Datenbank nicht leer, so kommt die Meldung...
 
 ![](Pictures/Alle-meine-Daten-weg-03.png)
 
