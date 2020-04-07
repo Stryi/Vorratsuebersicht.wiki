@@ -1,13 +1,31 @@
 ﻿### Habe die App gerade installiert, jetzt sind alle meine Daten weg
 
 Gelegentlich melden sich Benutzer, die nach der Installation und dem (stundenlangen) Eingeben
-der Daten feststelle, dass alle ihre Daten (z.B. am nächsten Tag) weg sind.
+der Daten feststellen, dass alle ihre Daten (z.B. am nächsten Tag) weg sind.
 
 Den Grund für den Fehler konnte ich bis jetzt nicht finden.
 Dafür habe ich aber gewisse Vorkehrung getroffen,
-so einen Fall zu entdecken und die Daten wiederherzustellen.
+um so einen Fall zu entdecken und die Daten wiederherzustellen.
+
+### Bitte zuerst prüfen! ###
+
+Vielleicht wurde beim Starten versehentlich auf "Test starten" angeklicht
+und die Daten dort eingegeben.
+
+![](Pictures/Alle-meine-Daten-weg-04.png)
+
+Damit sind die Daten nicht weg, aber halt in der Testdatenbank erfasst.
+Diese Testdatenbank kann aber nicht dauerhaft aktiviert werden.
+Sie muss jedes Mal nach dem Start der App in den Einstellungen
+(siehe Bild unten) aktiviert werden. 
+Die Übernahme der Daten in die produktive Datenbank ist noch nicht vorgesehen.
+
+![](Pictures/Alle-meine-Daten-weg-05.png)
+
 
 ### (Vermuteter) Verlauf des "Datengaus"
+
+**Beschreibung gilt für App bis zur Version 4.32 (CodeVersion 71)**
 
 Die App speichert ihre Daten zuerst im Anwendungsverzeichnis.
 Erst wenn sie Zugriff auf die SD Karte hat (z.B. nach dem ersten Foto),
