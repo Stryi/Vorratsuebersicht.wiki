@@ -24,3 +24,5 @@ Gibt man dagegen ein "K-", so werden alle Artikel ohne Kalorienangaben angezeigt
 Es gibt Artikel, für die gibt es mehrere EAN Codes (z.B 22120649).
 Diese können dann mit einem Komma separiert im Artikelstamm gespeichert werden.
 Wird eine der EAN Codes gescannt, so wird der Artiklen dann gefunden.
+
+(Verfügbar erst ab der Version 4.53)
