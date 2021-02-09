@@ -1,13 +1,13 @@
 ### Vorgehensweisen:
 
 * [Daten auf ein neues Smartphone übernehmen](Daten-auf-ein-neues-Smartphone-übernehmen)
-* [Fehler beim Zugriff auf die Datenbank](Fehler-beim-Zugriff-auf-die-Datenbank)
 * [Mehrere Datenbanken betreiben](Mehrere-Datenbanken-betreiben)
 * [Mindestmenge](Mindestmenge)
 
-### FAQ's
+### Problembehebung
 
 * [Nach der Installation sind alle meine Daten weg](Alle-meine-Daten-weg)
+* [Fehler beim Zugriff auf die Datenbank](Fehler-beim-Zugriff-auf-die-Datenbank)
 
 
 ### Tips und Tricks
