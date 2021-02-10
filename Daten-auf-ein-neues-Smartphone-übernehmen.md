@@ -1,5 +1,5 @@
 Wo sich die Datenbank befinden, können Sie in der App sehen, 
-wenn Sie auf das "Zahnrad" klicken. Oben wir dann das Pfad angezeigt.
+wenn Sie auf das "Zahnrad" klicken. Oben wir dann der Pfad angezeigt.
 Dort können Sie auch Backup erstellen oder zurückspielen.
 
 Wenn die Daten auf einer SD Karte gespeichert sind, 

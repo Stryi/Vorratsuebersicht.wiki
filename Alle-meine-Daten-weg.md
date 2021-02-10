@@ -4,7 +4,7 @@ Gelegentlich melden sich Benutzer, die nach der Installation und dem (stundenlan
 der Daten feststellen, dass alle ihre Daten (z.B. am nächsten Tag) weg sind.
 
 Ich konnte den Fehler zwar nicht nachvollziehen, dafür aber Mithilfe von "betroffenen"
-den Vorgang analysieren und eine Lösung ausgearbeiten.
+den Vorgang analysiert und eine Lösung ausgearbeitet.
 
 In der Version 4.44 (Code Version 77) habe ich unter "Einstellungen"...
 

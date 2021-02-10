@@ -10,7 +10,7 @@
 * [Fehler beim Zugriff auf die Datenbank](Fehler-beim-Zugriff-auf-die-Datenbank)
 
 
-### Tips und Tricks
+### Tipps und Tricks
 
 **Erweitere Suchoptionen**
 
@@ -19,10 +19,10 @@ Gibt man dagegen ein "K-", so werden alle Artikel ohne Kalorienangaben angezeigt
 
 (Verfügbar erst ab der Version 4.24)
 
-**Mehrere EAN Codes pro Artiklel**
+**Mehrere EAN Codes pro Artikel**
 
-Es gibt Artikel, für die gibt es mehrere EAN Codes (z.B 22120649).
+Es gibt Artikel, für die es mehrere EAN Codes (z.B. 22120649) gibt.
 Diese können dann mit einem Komma separiert im Artikelstamm gespeichert werden.
-Wird eine der EAN Codes gescannt, so wird der Artiklen dann gefunden.
+Wird eine der EAN Codes gescannt, so wird der Artikel dann gefunden.
 
 (Verfügbar erst ab der Version 4.53)
