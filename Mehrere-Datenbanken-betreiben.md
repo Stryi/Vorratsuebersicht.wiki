@@ -4,7 +4,7 @@ so kommt beim Starten der App eine Auswahl der Datenbanken.
 ![](Pictures/Mehrere-Datenbanken-01.png)
 
 **Anmerkung:** Wenn bei dieser Auswahl oben die "Zurück" Taste drückt,
-so wird ggf. eine Datei Vorraete.db3 erstellt, wenn sie noch nicht vorhanden ist.
+so wird ggf. in einer älteren App eine Datei Vorraete.db3 erstellt, wenn sie noch nicht vorhanden ist.
 
 Welche Datenbank Datei gerade aktiv ist, kann man unterhalb der Titelleiste sehen.
 Wenn die Datei 'Vorraete.db3' aktiv ist, so erscheint dort kein Name (ist Default).
@@ -16,7 +16,7 @@ Wo sich die Datenbank gerade befindet, kann man unter Einstellungen sehen:
 
 ![](Pictures/Mehrere-Datenbanken-03.png)
 
-Neue Datenbank Dateien kann man anlegen, indem man eine Vorhandene Datei kopiert
+Neue Datenbank Dateien kann man anlegen, indem man eine vorhandene Datei kopiert
 und sie dann umbenennt. Hier ein Beispiel:
 
 ![](Pictures/Mehrere-Datenbanken-04.png)
