@@ -24,6 +24,6 @@ Wenn ich jetzt 2 Stück aus dem Lager entnehme und auf Speichern drücke...
 &nbsp;&nbsp;&nbsp;&nbsp;<img src="Pictures/Mindestmenge_05.png" width="400px"/>
 
 Da ich noch 3 Stück im Lager haben, wird die Menge 3 für Einkaufsliste
-vorgeschlagen, damit meine bevorzugte Menge von 6 ich wieder im Lager habe.
+vorgeschlagen, damit ich meine bevorzugte Menge von 6 wieder im Lager habe.
  
 &nbsp;&nbsp;&nbsp;&nbsp;<img src="Pictures/Mindestmenge_06.png" width="400px"/>
