@@ -15,7 +15,7 @@
 **Erweitere Suchoptionen**
 
 Gibt man in der Artikelsuche ein "P-", so werden alle Artikel ohne Preis angezeigt.
-Gibt man dagegen ein "K-", so werden alle Artikel ohne Kalorienangaben angezeigt.
+Gibt man dagegen "K-" ein, so werden alle Artikel ohne Kalorienangaben angezeigt.
 
 (Verfügbar erst ab der Version 4.24)
 
