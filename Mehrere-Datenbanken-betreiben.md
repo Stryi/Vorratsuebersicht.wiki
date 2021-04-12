@@ -3,9 +3,6 @@ so kommt beim Starten der App eine Auswahl der Datenbanken.
 
 ![](Pictures/Mehrere-Datenbanken-01.png)
 
-**Anmerkung:** Wenn bei dieser Auswahl oben die "Zurück" Taste drückt,
-so wird ggf. in einer älteren App eine Datei Vorraete.db3 erstellt, wenn sie noch nicht vorhanden ist.
-
 Welche Datenbank Datei gerade aktiv ist, kann man unterhalb der Titelleiste sehen.
 Wenn die Datei 'Vorraete.db3' aktiv ist, so erscheint dort kein Name (ist Default).
 Alle Funktionen (Daten erfassen, Backup, Restore,...) beziehen sich dann auf diese Datenbank.
@@ -16,7 +13,11 @@ Wo sich die Datenbank gerade befindet, kann man unter Einstellungen sehen:
 
 ![](Pictures/Mehrere-Datenbanken-03.png)
 
-Neue Datenbank Dateien kann man anlegen, indem man eine vorhandene Datei kopiert
+Eine Datenbank kann man mit diesem Icon auswählen (erst ab Version 6.1x)
+
+![](Pictures/Mehrere-Datenbanken-06.png)
+
+Neue Datenbank Dateien kann man zur Zeit anlegen, indem man eine vorhandene Datei kopiert
 und sie dann umbenennt. Hier ein Beispiel:
 
 ![](Pictures/Mehrere-Datenbanken-04.png)
@@ -29,6 +30,10 @@ um die Datenbank Dateien für die Synchronisierung bereitzustellen.
 Diese Art der Synchronisation ist jedoch zurzeit als **Experimentell und
 auf eigene Verantwortung** zu betrachten, denn dafür gibt es noch zu wenig Erkenntnis.
 
+In einer zukünftigen Android Versionen soll diese Funktionalität jedoch aus
+Sicherheitsgründen nicht mehr möglich sein, d.h. die App wird keine Berechtigungen mehr haben,
+dort auf Dateien zuzugreifen. Es wird nur Dateien im eigenem Verzeichnis zulassen.
+
 ![](Pictures/Mehrere-Datenbanken-05.png)
 
 **Anmerkung für ältere Installationen**
@@ -38,3 +43,4 @@ Befindet sich eine Datenbank Datei im Applikationsverzeichnis der App
 so ist der Zugriff auf dieses Verzeichnis fast unmöglich.
 So ein Fall tritt nur dann auf, wenn die App keinen Zugriff auf den internen Speicher bekommen hat.
 Das kann nur bei Installationen auftreten, die zuerst die Version bis 4.32 installiert haben.
+
