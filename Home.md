@@ -1,3 +1,8 @@
+### Funktionsweise
+
+* [Artikel und Lagerbestand erfassen](Funktionsweise-Artikel-und-Lagerbestand-erfassen)
+* [Logik der Bestellmenge](Funktionsweise-Bestellmenge)
+
 ### Vorgehensweisen:
 
 * [Daten auf ein neues Smartphone übernehmen](Daten-auf-ein-neues-Smartphone-übernehmen)
