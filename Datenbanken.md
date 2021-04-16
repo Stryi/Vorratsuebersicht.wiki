@@ -1,10 +1,6 @@
-Ab November 2021 wird dieser Appnicht mehr möglich sein,
-auf den gesamten internen Speicher vom Smartphone zuzugreifen.
-
-
-in den Google Play Store upgedatet werden,
-dürfen dann nur noch auf diesen App-Speicher zugreifen (API level 30, Android 11).
-
+Ab November 2021 wird den neuen Versionen dieser App
+nicht mehr möglich sein, auf den gesamten internen Speicher
+vom Smartphone zuzugreifen.
 
 
 Die Datenbank bis zu Android 5.1 befand sich im Verzeichnis
