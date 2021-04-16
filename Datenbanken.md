@@ -8,7 +8,7 @@ Für Android ab der Version 6.0 dagegen im Verzeichnis
 
 Mit Android 10 hat Google verschärfte Vorschriften für den Zugriff auf
 den Internen Speicher für die App erlassen. Daraufhin dürfen die Apps,
-die ab November 2021 in den Play Store aktualisiert werden 
+die ab November 2021 in den Play Store aktualisiert werden, 
 nicht mehr auf den gesamten internen Speicher zugrifen, sondern nur
 in das Verzeichnis, in dem die App installiert ist.
 
