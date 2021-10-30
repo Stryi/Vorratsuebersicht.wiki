@@ -18,7 +18,7 @@
 
 ### Ältere Versionen downloaden
 
-* Version 6.13 für Android 5.1 [downloaden](Versions/de.stryi.Vorratsuebersicht.06.13.101.apk)
+* Version 6.13 für ab Android 5.1 [downloaden](Versions/de.stryi.Vorratsuebersicht.06.13.101.apk)
 
 ### Tipps und Tricks
 
