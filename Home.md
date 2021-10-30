@@ -16,6 +16,10 @@
 * [Fehler beim Zugriff auf die Datenbank](Fehler-beim-Zugriff-auf-die-Datenbank)
 
 
+### Ältere Versionen downloaden
+
+* Version für Android 5.1 downloaden (Version/de.stryi.Vorratsuebersicht.06.13.101.apk)
+
 ### Tipps und Tricks
 
 **Erweitere Suchoptionen**
