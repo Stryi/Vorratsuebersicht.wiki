@@ -1,3 +1,5 @@
+**Vorgehensweise bis App Version 6.11**
+
 Befinden sich im Datenbankverzeichnis mehrere db3-Dateien,
 so kommt beim Starten der App eine Auswahl der Datenbanken.
 
