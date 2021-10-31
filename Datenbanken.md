@@ -1,4 +1,5 @@
-Die Datenbank bis zu Android 5.1 befand sich im Verzeichnis
+Falls die Datenbank im internen Speicher gespeichert wird,
+so befindet sich ie Datenbank bis zu Android 5.1 im Verzeichnis
 
     /storage/sdcard/Vorratsuebersicht
 
