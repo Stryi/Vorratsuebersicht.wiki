@@ -1,6 +1,6 @@
 **Vorgehensweise bis App Version 6.11**
 
-Befinden sich im [Datenbankverzeichnis](Datenbanken.md) mehrere db3-Dateien,
+Befinden sich im [Datenbankverzeichnis](Datenbanken) mehrere db3-Dateien,
 so kommt beim Starten der App eine Auswahl der Datenbanken.
 
 ![](Pictures/Mehrere-Datenbanken-01.png)
