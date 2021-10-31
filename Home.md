@@ -1,7 +1,7 @@
 ### Funktionsweise
 
 * [Artikel und Lagerbestand erfassen](Funktionsweise-Artikel-und-Lagerbestand-erfassen)
-* [Logik der Bestellmenge](Funktionsweise-Bestellmenge)
+* [Logik der Bestellmengen](Funktionsweise-Bestellmenge)
 
 ### Vorgehensweisen:
 
@@ -18,7 +18,14 @@
 
 ### Ältere Versionen downloaden
 
-* Version 6.13 für ab Android 5.1 [downloaden](Versions/de.stryi.Vorratsuebersicht.06.13.101.apk)
+Für ältere Smartphones, für die es kein Update mehr im Google Play gibt,
+oder falls nach dem Update Probleme mit der App aufgetreten sind.
+
+Ältere Versionen können aber noch Fehler haben, die in der weiteren Version behoben wurden.
+Hier eine Liste der [Features nach Versionsnummer](https://raw.githubusercontent.com/Stryi/Vorratsuebersicht/master/ReadMe%20-%20Release%20Notes.txt)
+
+* [Version 6.13](Versions/de.stryi.Vorratsuebersicht.06.13.101.apk) - für ab Android 5.1 
+* [Version 4.75](Versions/de.stryi.Vorratsuebersicht.04.75.91.apk) - für ab Android 2.3 
 
 ### Tipps und Tricks
 
