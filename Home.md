@@ -6,7 +6,7 @@
 ### Vorgehensweisen:
 
 * [Daten auf ein neues Smartphone übernehmen](Daten-auf-ein-neues-Smartphone-übernehmen)
-* [Mehrere Datenbanken betreiben](Mehrere-Datenbanken-betreiben)
+* [Mehrere Datenbanken betreiben - bis Version 6.11](Mehrere-Datenbanken-betreiben)
 * [Mindestmenge](Mindestmenge)
 * [Datenbanken](Datenbanken)
 
