@@ -24,6 +24,7 @@ oder falls nach dem Update Probleme mit der App aufgetreten sind.
 Ältere Versionen können aber noch Fehler haben, die in der weiteren Version behoben wurden.
 Hier eine Liste der [Features nach Versionsnummer](https://raw.githubusercontent.com/Stryi/Vorratsuebersicht/master/ReadMe%20-%20Release%20Notes.txt)
 
+* [Version 6.23](Versions/de.stryi.Vorratsuebersicht.06.23.106.apk) - für ab Android 9 
 * [Version 6.13](Versions/de.stryi.Vorratsuebersicht.06.13.101.apk) - für ab Android 5.1 
 * [Version 4.75](Versions/de.stryi.Vorratsuebersicht.04.75.91.apk) - für ab Android 2.3 
 
