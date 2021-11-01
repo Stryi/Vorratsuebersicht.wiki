@@ -29,7 +29,7 @@ Bis zur App Version 6.13 wird die Datenbank standardmäßig im Root-Verzeichnis
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img src="Pictures/Neues_Smartphone_02.png" />
 
-&nbsp;&nbsp;&nbsp;&nbsp;<img src="Pictures/Neues_Smartphone_02_Phone.png" />
+&nbsp;<img src="Pictures/Neues_Smartphone_02_Phone.png" />
 
 Von dort kann die Datei direkt mit dem Smartphone auf die SD Karte (falls vorhanden),
 auf die Festplatte des PCs (über ein USB Kabel) oder in Google Drive kopiert werden.
