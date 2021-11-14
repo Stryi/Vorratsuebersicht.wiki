@@ -3,7 +3,7 @@
 * [Artikel und Lagerbestand erfassen](Funktionsweise-Artikel-und-Lagerbestand-erfassen)
 * [Logik der Bestellmengen](Funktionsweise-Bestellmenge)
 
-### Vorgehensweisen:
+### Vorgehensweisen
 
 * [Daten auf ein neues Smartphone übernehmen](Daten-auf-ein-neues-Smartphone-übernehmen)
 * [Mehrere Datenbanken betreiben - bis Version 6.11](Mehrere-Datenbanken-betreiben)
