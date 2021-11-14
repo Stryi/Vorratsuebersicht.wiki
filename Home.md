@@ -12,6 +12,7 @@
 
 ### Problembehebung
 
+* [Nach dem Update startet die App nicht mehr](App-startet-nicht-mehr)
 * [Nach der Installation sind alle meine Daten weg](Alle-meine-Daten-weg)
 * [Fehler beim Zugriff auf die Datenbank](Fehler-beim-Zugriff-auf-die-Datenbank)
 
