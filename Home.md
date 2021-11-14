@@ -27,6 +27,9 @@ Hier eine Liste der [Features nach Versionsnummer](https://raw.githubusercontent
 * für ab Android 9<br>
   [Version 6.23](Versions/de.stryi.Vorratsuebersicht.06.23.106.apk)
   
+* für ab Android 8<br>
+  [Version 6.24](Versions/de.stryi.Vorratsuebersicht.06.24.107.apk)
+
 * für ab Android 5.1<br>
   [Version 6.22](Versions/de.stryi.Vorratsuebersicht.06.22.105.apk)<br>
   [Version 6.13](Versions/de.stryi.Vorratsuebersicht.06.13.101.apk)<br>
