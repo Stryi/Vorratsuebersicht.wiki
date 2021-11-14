@@ -18,8 +18,9 @@
 
 ### Ältere Versionen downloaden
 
-Für ältere Smartphones, für die es kein Update mehr im Google Play gibt,
-oder falls nach dem Update Probleme mit der App aufgetreten sind.
+Für ältere Smartphones, für die es kein Update mehr im 
+[Google Play](https://play.google.com/store/apps/details?id=de.stryi.Vorratsuebersicht&hl=de&gl=DE)
+gibt, oder falls nach dem Update Probleme mit der App aufgetreten sind.
 
 Ältere Versionen können aber noch Fehler haben, die in der weiteren Version behoben wurden.
 Hier eine Liste der [Features nach Versionsnummer](https://raw.githubusercontent.com/Stryi/Vorratsuebersicht/master/ReadMe%20-%20Release%20Notes.txt)
