@@ -27,9 +27,9 @@ auf das neue Smartphone kopieren (verschieben).
 Bis zur App Version 6.13 wird die Datenbank standardmäßig im Root-Verzeichnis 
 "Vorratsueberischt" des internen Speichers (Phone) gespeichert.
 
-&nbsp;&nbsp;&nbsp;&nbsp;<img src="Pictures/Neues_Smartphone_02.png" />
+&nbsp;&nbsp;&nbsp;&nbsp;<img src="Pictures/Neues_Smartphone/Neues_Smartphone_02.png" />
 
-&nbsp;<img src="Pictures/Neues_Smartphone_02_Phone.png" />
+&nbsp;<img src="Pictures/Neues_Smartphone/Neues_Smartphone_02_Phone.png" />
 
 Von dort kann die Datei direkt mit dem Smartphone auf die SD Karte (falls vorhanden),
 auf die Festplatte des PCs (über ein USB Kabel) oder in Google Drive kopiert werden.
@@ -42,7 +42,7 @@ erlauben den Zugriff auf dem Smartphone und navigieren Sie im PC in das Verzeich
     Phone -> Android -> data -> de.stryi.Vorratsuebersicht -> files
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;<img src="Pictures/Neues_Smartphone_03.png" />
+&nbsp;&nbsp;&nbsp;&nbsp;<img src="Pictures/Neues_Smartphone/Neues_Smartphone_03.png" />
 
 Sichern Sie die Dateien aus dem Verzeichnis auf den Computer.
 

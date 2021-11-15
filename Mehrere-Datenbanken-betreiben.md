@@ -3,26 +3,26 @@
 Befinden sich im [Datenbankverzeichnis](Datenbanken) mehrere db3-Dateien,
 so kommt beim Starten der App eine Auswahl der Datenbanken.
 
-![](Pictures/Mehrere-Datenbanken-01.png)
+![](Pictures/Mehrere_Datenbanken/Mehrere-Datenbanken-01.png)
 
 Welche Datenbank Datei gerade aktiv ist, kann man unterhalb der Titelleiste sehen.
 Wenn die Datei 'Vorraete.db3' aktiv ist, so erscheint dort kein Name (ist Default).
 Alle Funktionen (Daten erfassen, Backup, Restore,...) beziehen sich dann auf diese Datenbank.
 
-![](Pictures/Mehrere-Datenbanken-02.png)
+![](Pictures/Mehrere_Datenbanken/Mehrere-Datenbanken-02.png)
 
 Wo sich die Datenbank gerade befindet, kann man unter Einstellungen sehen:
 
-![](Pictures/Mehrere-Datenbanken-03.png)
+![](Pictures/Mehrere_Datenbanken/Mehrere-Datenbanken-03.png)
 
 Eine Datenbank kann man mit diesem Icon auswählen (erst ab Version 6.1x)
 
-![](Pictures/Mehrere-Datenbanken-06.png)
+![](Pictures/Mehrere_Datenbanken/Mehrere-Datenbanken-06.png)
 
 Neue Datenbank Dateien kann man zur Zeit anlegen, indem man eine vorhandene Datei kopiert
 und sie dann umbenennt. Hier ein Beispiel:
 
-![](Pictures/Mehrere-Datenbanken-04.png)
+![](Pictures/Mehrere_Datenbanken/Mehrere-Datenbanken-04.png)
 
 **Weiterer zusätzlicher Pfad für die Datenbank-Dateien**
 
@@ -36,7 +36,7 @@ In einer zukünftigen Android Versionen soll diese Funktionalität jedoch aus
 Sicherheitsgründen nicht mehr möglich sein, d.h. die App wird keine Berechtigungen mehr haben,
 dort auf Dateien zuzugreifen. Es wird nur Dateien im eigenem Verzeichnis zulassen.
 
-![](Pictures/Mehrere-Datenbanken-05.png)
+![](Pictures/Mehrere_Datenbanken/Mehrere-Datenbanken-05.png)
 
 **Anmerkung für ältere Installationen**
 
