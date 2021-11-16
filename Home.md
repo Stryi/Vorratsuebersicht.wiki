@@ -36,7 +36,7 @@ Hier eine Liste der [Features nach Versionsnummer](https://raw.githubusercontent
   [Version 6.13](Versions/de.stryi.Vorratsuebersicht.06.13.101.apk)<br>
 
 * für ab Android 4.4<br>
-  [Version 6.24](Versions/de.stryi.Vorratsuebersicht.06.24.107-Test.apk) - Experimentell!
+  [Version 6.24](Versions/de.stryi.Vorratsuebersicht.06.24.107-Test.apk)
 
 * für ab Android 4.1<br>
   [Version 5.03](Versions/de.stryi.Vorratsuebersicht.05.03.93.apk)<br>
