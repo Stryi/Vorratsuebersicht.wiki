@@ -16,7 +16,6 @@
 * [Nach der Installation sind alle meine Daten weg](Alle-meine-Daten-weg)
 * [Fehler beim Zugriff auf die Datenbank](Fehler-beim-Zugriff-auf-die-Datenbank)
 
-
 ### Ältere Versionen downloaden
 
 Für ältere Smartphones, für die es kein Update mehr im 
