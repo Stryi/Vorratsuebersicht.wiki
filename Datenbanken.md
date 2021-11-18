@@ -1,5 +1,5 @@
 Falls die Datenbank im internen Speicher gespeichert wird,
-so befindet sich ie Datenbank bis zu Android 5.1 im Verzeichnis
+so befindet sich die Datenbank bis zu Android 5.1 im Verzeichnis
 
     /storage/sdcard/Vorratsuebersicht
 
@@ -8,9 +8,9 @@ Für Android ab der Version 6.0 dagegen im Verzeichnis
     /storage/emulated/0/Vorratsuebersicht
 
 Mit Android 10 hat Google verschärfte Vorschriften für den Zugriff auf
-den Internen Speicher für die App erlassen. Daraufhin dürfen die Apps,
+den internen Speicher für die App erlassen. Daraufhin dürfen die Apps,
 die ab November 2021 in den Play Store aktualisiert werden, 
-nicht mehr auf den gesamten internen Speicher zugrifen, sondern nur
+nicht mehr auf den gesamten internen Speicher zugreifen, sondern nur
 in das Verzeichnis, in dem die App installiert ist.
 
     /storage/emulated/0/Android/data/de.stryi.Vorratsuebersicht/files
