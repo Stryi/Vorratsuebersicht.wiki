@@ -40,6 +40,8 @@ Hier eine Liste der [Features nach Versionsnummer](https://raw.githubusercontent
   [Version 6.26](Versions/de.stryi.Vorratsuebersicht.06.26.109-Test.apk)<br>
   [Version 6.26](Versions/de.stryi.Vorratsuebersicht.06.26.109-Test-arm.apk) (arm)<br>
   [Version 6.26](Versions/de.stryi.Vorratsuebersicht.06.26.109-Test-x86.apk) (x86)<br>
+  [Version 6.26](Versions/de.stryi.Vorratsuebersicht.06.26.109-Test.apk)<br> (Test)<br>
+
   [Version 6.24](Versions/de.stryi.Vorratsuebersicht.06.24.107-Test.apk)<br>
 
 * für ab Android 4.1<br>
