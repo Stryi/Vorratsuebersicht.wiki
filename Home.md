@@ -26,19 +26,19 @@ gibt, oder falls nach dem Update Probleme mit der App aufgetreten sind.
 Hier eine Liste der [Features nach Versionsnummer](https://raw.githubusercontent.com/Stryi/Vorratsuebersicht/master/ReadMe%20-%20Release%20Notes.txt)
 
 * für ab Android 9<br>
-  [Version 6.26](Versions/de.stryi.Vorratsuebersicht.06.26.109.apk)
-  [Version 6.23](Versions/de.stryi.Vorratsuebersicht.06.23.106.apk)
+  [Version 6.26](Versions/de.stryi.Vorratsuebersicht.06.26.109.apk)<br>
+  [Version 6.23](Versions/de.stryi.Vorratsuebersicht.06.23.106.apk)<br>
   
 * für ab Android 8<br>
-  [Version 6.24](Versions/de.stryi.Vorratsuebersicht.06.24.107.apk)
+  [Version 6.24](Versions/de.stryi.Vorratsuebersicht.06.24.107.apk)<br>
 
 * für ab Android 5.1<br>
   [Version 6.22](Versions/de.stryi.Vorratsuebersicht.06.22.105.apk)<br>
   [Version 6.13](Versions/de.stryi.Vorratsuebersicht.06.13.101.apk)<br>
 
 * für ab Android 5<br>
-  [Version 6.26](Versions/de.stryi.Vorratsuebersicht.06.26.109-Test.apk)
-  [Version 6.24](Versions/de.stryi.Vorratsuebersicht.06.24.107-Test.apk)
+  [Version 6.26](Versions/de.stryi.Vorratsuebersicht.06.26.109-Test.apk)<br>
+  [Version 6.24](Versions/de.stryi.Vorratsuebersicht.06.24.107-Test.apk)<br>
 
 * für ab Android 4.1<br>
   [Version 5.03](Versions/de.stryi.Vorratsuebersicht.05.03.93.apk)<br>
