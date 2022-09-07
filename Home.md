@@ -60,10 +60,14 @@ Hier eine Liste der [Features nach Versionsnummer](https://raw.githubusercontent
 
 **Erweitere Suchoptionen**
 
-Gibt man in der Artikelsuche ein "P-", so werden alle Artikel ohne Preis angezeigt.
-Gibt man dagegen "K-" ein, so werden alle Artikel ohne Kalorienangaben angezeigt.
+Es gibt vorläufig fest definierte Texte in der Artikelsuche, die die Liste entsprechend filtern.
 
-(Verfügbar erst ab der Version 4.24)
+P-  Zeigt alle Artikel ohne Preis.
+
+K- Zeigt Artikel ohne Kalorieangaben (ab Version 4.24).
+
+B+ Zeigt alle Artikel ohne Bestand und die noch nicht auf der Einkaufsliste stehen (ab Version 7.02).
+
 
 **Mehrere EAN Codes pro Artikel**
 
@@ -72,3 +76,11 @@ Diese können dann mit einem Komma separiert im Artikelstamm gespeichert werden.
 Wird eine der EAN Codes gescannt, so wird der Artikel dann gefunden.
 
 (Verfügbar erst ab der Version 4.53)
+
+**Mehrere Einkaufsmärkte im Artikel***
+
+(Verfügbar erst ab der Version 7.02)
+
+Werden im Artikel mehrere Einkaufsmärkte getrennt durch Semikolon eingegeben,
+so werden diese auf dem Einkaufszettel auch in dem entsprechendem Filter
+auf Einkaufsmarkt angezeigt.
