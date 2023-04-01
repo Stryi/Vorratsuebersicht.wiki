@@ -42,7 +42,7 @@ Hier eine Liste der [Features nach Versionsnummer](https://raw.githubusercontent
   [Version 6.24](Versions/de.stryi.Vorratsuebersicht.06.24.107-Test.apk)<br>
 
 * für ab Android 4.4<br>
-  [Version 7.10](Versions/de.stryi.Vorratsuebersicht.07.10.127.apk)<br>
+  [Version 7.13](Versions/de.stryi.Vorratsuebersicht.07.13.130.apk)<br>
   [Version 7.01](Versions/de.stryi.Vorratsuebersicht.07.01.121.abAndroid4.4.apk)<br>
   [Version 7.01](Versions/de.stryi.Vorratsuebersicht.07.01.121.abAndroid4.4.arm.apk) (arm)<br>
   [Version 7.01](Versions/de.stryi.Vorratsuebersicht.07.01.121.abAndroid4.4.x86.apk) (x86)<br>
