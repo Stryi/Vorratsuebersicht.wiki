@@ -78,7 +78,7 @@ Wird eine der EAN Codes gescannt, so wird der Artikel dann gefunden.
 
 (Verfügbar erst ab der Version 4.53)
 
-**Mehrere Einkaufsmärkte im Artikel***
+**Mehrere Einkaufsmärkte im Artikel**
 
 (Verfügbar erst ab der Version 7.02)
 
@@ -87,18 +87,26 @@ so werden diese auf dem Einkaufszettel auch in dem entsprechendem Filter
 auf Einkaufsmarkt angezeigt.
 
 
-**Beta Program***
+**Beta Program**
 
 Über die folgenden Link können sie sich als Beta Tester an- und abmelden.
 Damit bekommen sie neue Features früher zum Testen.
 ACHTUNG: Die Neuerungen können noch fehlerhaft sein und/oder die App zum Absturz bringen.
 
+* [Interner Tester](https://play.google.com/apps/internaltest/4697556532584863618)
+  
+  Hier brauche ich noch zusätzlich die E-Mail Adresse, mit der der Benutzer
+  bei Google angemeldet wurde. Interne Tester sind so quasi die Mitarbeiter der App-Firma
+  (ich bin jedoch einzelne Person).
+  
 
-* [Interner Tester](https://play.google.com/apps/internaltest/4697556532584863618)<br>
+* [Geschlossener/Offener Test](https://play.google.com/apps/testing/de.stryi.Vorratsuebersicht)
 
-* [Geschlossener/Offener Test](https://play.google.com/apps/testing/de.stryi.Vorratsuebersicht)<br>
+  Als solcher Tester kann sich jeder hier eintragen und wieder austragen.
 
-[App auf Google Play](https://play.google.com/store/apps/details?id=de.stryi.Vorratsuebersicht)<br>
+
+Die App kann dann auf [Google Play](https://play.google.com/store/apps/details?id=de.stryi.Vorratsuebersicht)
+installiert oder deinstalliert werden.<br>
 
 
 
