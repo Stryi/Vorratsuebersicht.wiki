@@ -85,3 +85,22 @@ Wird eine der EAN Codes gescannt, so wird der Artikel dann gefunden.
 Werden im Artikel mehrere Einkaufsmärkte getrennt durch Semikolon eingegeben,
 so werden diese auf dem Einkaufszettel auch in dem entsprechendem Filter
 auf Einkaufsmarkt angezeigt.
+
+
+**Beta Program***
+
+Über die folgenden Link können sie sich als Beta Tester an- und abmelden.
+Damit bekommen sie neue Features früher zum Testen.
+ACHTUNG: Die Neuerungen können noch fehlerhaft sein und/oder die App zum Absturz bringen.
+
+
+[Interner Tester](https://play.google.com/apps/internaltest/4697556532584863618)
+
+[Geschlossener Test](https://play.google.com/apps/testing/de.stryi.Vorratsuebersicht)
+https://play.google.com/store/apps/details?id=de.stryi.Vorratsuebersicht
+
+[Offener Teste](https://play.google.com/apps/testing/de.stryi.Vorratsuebersicht)
+https://play.google.com/store/apps/details?id=de.stryi.Vorratsuebersicht
+
+
+
