@@ -95,9 +95,10 @@ ACHTUNG: Die Neuerungen können noch fehlerhaft sein und/oder die App zum Abstur
 
 * [Interner Tester](https://play.google.com/apps/internaltest/4697556532584863618)
   
+  Interne Tester sind so quasi die Mitarbeiter der App-Firma.
+  (Ich bin jedoch einzelne private Person).
   Hier brauche ich noch zusätzlich die E-Mail Adresse, mit der der Benutzer
-  bei Google angemeldet wurde. Interne Tester sind so quasi die Mitarbeiter der App-Firma
-  (ich bin jedoch einzelne Person).
+  auf seinem Smartphone angemeldet ist. 
   
 
 * [Geschlossener/Offener Test](https://play.google.com/apps/testing/de.stryi.Vorratsuebersicht)
