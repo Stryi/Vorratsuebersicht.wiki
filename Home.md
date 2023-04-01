@@ -97,10 +97,10 @@ ACHTUNG: Die Neuerungen können noch fehlerhaft sein und/oder die App zum Abstur
 [Interner Tester](https://play.google.com/apps/internaltest/4697556532584863618)
 
 [Geschlossener Test](https://play.google.com/apps/testing/de.stryi.Vorratsuebersicht)
-https://play.google.com/store/apps/details?id=de.stryi.Vorratsuebersicht
+[Google Play Installation](https://play.google.com/store/apps/details?id=de.stryi.Vorratsuebersicht)
 
 [Offener Teste](https://play.google.com/apps/testing/de.stryi.Vorratsuebersicht)
-https://play.google.com/store/apps/details?id=de.stryi.Vorratsuebersicht
+[Google Play Installation](https://play.google.com/store/apps/details?id=de.stryi.Vorratsuebersicht)
 
 
 
