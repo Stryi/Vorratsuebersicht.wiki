@@ -94,13 +94,11 @@ Damit bekommen sie neue Features früher zum Testen.
 ACHTUNG: Die Neuerungen können noch fehlerhaft sein und/oder die App zum Absturz bringen.
 
 
-[Interner Tester](https://play.google.com/apps/internaltest/4697556532584863618)<br>
+* [Interner Tester](https://play.google.com/apps/internaltest/4697556532584863618)<br>
 
-[Geschlossener Test](https://play.google.com/apps/testing/de.stryi.Vorratsuebersicht)<br>
-[Google Play Installation](https://play.google.com/store/apps/details?id=de.stryi.Vorratsuebersicht)<br>
+* [Geschlossener/Offener Test](https://play.google.com/apps/testing/de.stryi.Vorratsuebersicht)<br>
 
-[Offener Teste](https://play.google.com/apps/testing/de.stryi.Vorratsuebersicht)<br>
-[Google Play Installation](https://play.google.com/store/apps/details?id=de.stryi.Vorratsuebersicht)<br>
+[App auf Google Play](https://play.google.com/store/apps/details?id=de.stryi.Vorratsuebersicht)<br>
 
 
 
