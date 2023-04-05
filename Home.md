@@ -42,7 +42,7 @@ Hier eine Liste der [Features nach Versionsnummer](https://raw.githubusercontent
   [Version 6.24](Versions/de.stryi.Vorratsuebersicht.06.24.107-Test.apk)<br>
 
 * für ab Android 4.4<br>
-  [Version 7.13](Versions/de.stryi.Vorratsuebersicht.07.13.130.apk)<br>
+  [Version 7.15](Versions/de.stryi.Vorratsuebersicht.07.15.132.apk)<br>
   [Version 7.01](Versions/de.stryi.Vorratsuebersicht.07.01.121.abAndroid4.4.apk)<br>
   [Version 7.01](Versions/de.stryi.Vorratsuebersicht.07.01.121.abAndroid4.4.arm.apk) (arm)<br>
   [Version 7.01](Versions/de.stryi.Vorratsuebersicht.07.01.121.abAndroid4.4.x86.apk) (x86)<br>
@@ -85,29 +85,3 @@ Wird eine der EAN Codes gescannt, so wird der Artikel dann gefunden.
 Werden im Artikel mehrere Einkaufsmärkte getrennt durch Semikolon eingegeben,
 so werden diese auf dem Einkaufszettel auch in dem entsprechendem Filter
 auf Einkaufsmarkt angezeigt.
-
-
-**Beta Program**
-
-Über die folgenden Link können sie sich als Beta Tester an- und abmelden.
-Damit bekommen sie neue Features früher zum Testen.
-ACHTUNG: Die Neuerungen können noch fehlerhaft sein und/oder die App zum Absturz bringen.
-
-* [Interner Tester](https://play.google.com/apps/internaltest/4697556532584863618)
-  
-  Interne Tester sind so quasi die Mitarbeiter der App-Firma.
-  (Ich bin jedoch einzelne private Person).
-  Hier brauche ich noch zusätzlich die E-Mail Adresse, mit der der Benutzer
-  auf seinem Smartphone angemeldet ist. 
-  
-
-* [Geschlossener/Offener Test](https://play.google.com/apps/testing/de.stryi.Vorratsuebersicht)
-
-  Als solcher Tester kann sich jeder hier eintragen und wieder austragen.
-
-
-Die App kann dann auf [Google Play](https://play.google.com/store/apps/details?id=de.stryi.Vorratsuebersicht)
-installiert oder deinstalliert werden.<br>
-
-
-
