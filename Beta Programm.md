@@ -1,4 +1,3 @@
-### Beta Program
 
 Über die folgenden Link können sie sich als Beta Tester an- und abmelden.
 Damit bekommen sie neue Features früher zum Testen und können Einfluss auf die Umsetzung nehmen.
