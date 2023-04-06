@@ -20,7 +20,7 @@ Deaktivieren Sie in Google Play das automatische Update.
 * [Offener Test](https://play.google.com/apps/testing/de.stryi.Vorratsuebersicht)
 
   Hier testen alle Benutzer, die sich über den Link als Testbenutzer angemeldet haben.
-  Eine E-Mail-Adresse raucht man dazu nicht.
+  Eine E-Mail-Adresse braucht man dazu nicht.
 
 Die App kann dann auf [Google Play](https://play.google.com/store/apps/details?id=de.stryi.Vorratsuebersicht)
 installiert oder deinstalliert werden.<br>
