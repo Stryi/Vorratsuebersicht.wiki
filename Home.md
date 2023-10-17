@@ -58,7 +58,7 @@ Hier eine Liste der [Features nach Versionsnummer](https://raw.githubusercontent
 * für ab Android 2.3<br>
   [Version 4.75](Versions/de.stryi.Vorratsuebersicht.04.75.91.apk)<br>
 
-* Alpha Version
+* Alpha Version<br>
   [Version 8.00-alpha1](Versions/de.stryi.Vorratsuebersicht.08.00.136-alpha1.apk)<br>
 
 
