@@ -25,6 +25,24 @@ gibt, oder falls nach dem Update Probleme mit der App aufgetreten sind.
 Ältere Versionen können aber noch Fehler haben, die in der weiteren Version behoben wurden.
 Hier eine Liste der [Features nach Versionsnummer](https://raw.githubusercontent.com/Stryi/Vorratsuebersicht/master/ReadMe%20-%20Release%20Notes.txt)
 
+* für ab Android 4.4<br>
+  [Version 8.00](Versions/de.stryi.Vorratsuebersicht.08.00.138.apk)<br>
+  [Version 7.30](Versions/de.stryi.Vorratsuebersicht.07.30.135.apk)<br>
+  [Version 7.15](Versions/de.stryi.Vorratsuebersicht.07.15.132.apk)<br>
+  [Version 7.01](Versions/de.stryi.Vorratsuebersicht.07.01.121.abAndroid4.4.apk)<br>
+  [Version 7.01](Versions/de.stryi.Vorratsuebersicht.07.01.121.abAndroid4.4.arm.apk) (arm)<br>
+  [Version 7.01](Versions/de.stryi.Vorratsuebersicht.07.01.121.abAndroid4.4.x86.apk) (x86)<br>
+  [Version 6.29](Versions/de.stryi.Vorratsuebersicht.06.29.112.abAndroid4.4.apk)<br>
+  [Version 6.29](Versions/de.stryi.Vorratsuebersicht.06.29.112.abAndroid4.4.arm.apk) (arm)<br>
+  [Version 6.29](Versions/de.stryi.Vorratsuebersicht.06.29.112.abAndroid4.4.x86.apk) (x86)<br>
+
+* für ab Android 4.1<br>
+  [Version 5.03](Versions/de.stryi.Vorratsuebersicht.05.03.93.apk)<br>
+
+* für ab Android 2.3<br>
+  [Version 4.75](Versions/de.stryi.Vorratsuebersicht.04.75.91.apk)<br>
+
+  
 * für ab Android 9<br>
   [Version 7.01](Versions/de.stryi.Vorratsuebersicht.07.01.121.apk)<br>
   [Version 6.29](Versions/de.stryi.Vorratsuebersicht.06.29.112.apk)<br>
@@ -40,24 +58,6 @@ Hier eine Liste der [Features nach Versionsnummer](https://raw.githubusercontent
 
 * für ab Android 5<br>
   [Version 6.24](Versions/de.stryi.Vorratsuebersicht.06.24.107-Test.apk)<br>
-
-* für ab Android 4.4<br>
-  [Version 8.00](Versions/de.stryi.Vorratsuebersicht.08.00.138.apk)<br>
-  [Version 7.30](Versions/de.stryi.Vorratsuebersicht.07.30.135.apk)<br>
-  [Version 7.15](Versions/de.stryi.Vorratsuebersicht.07.15.132.apk)<br>
-  [Version 7.01](Versions/de.stryi.Vorratsuebersicht.07.01.121.abAndroid4.4.apk)<br>
-  [Version 7.01](Versions/de.stryi.Vorratsuebersicht.07.01.121.abAndroid4.4.arm.apk) (arm)<br>
-  [Version 7.01](Versions/de.stryi.Vorratsuebersicht.07.01.121.abAndroid4.4.x86.apk) (x86)<br>
-
-  [Version 6.29](Versions/de.stryi.Vorratsuebersicht.06.29.112.abAndroid4.4.apk)<br>
-  [Version 6.29](Versions/de.stryi.Vorratsuebersicht.06.29.112.abAndroid4.4.arm.apk) (arm)<br>
-  [Version 6.29](Versions/de.stryi.Vorratsuebersicht.06.29.112.abAndroid4.4.x86.apk) (x86)<br>
-  
-* für ab Android 4.1<br>
-  [Version 5.03](Versions/de.stryi.Vorratsuebersicht.05.03.93.apk)<br>
-
-* für ab Android 2.3<br>
-  [Version 4.75](Versions/de.stryi.Vorratsuebersicht.04.75.91.apk)<br>
 
 * Vorschau Version<br>
   [Version 8.01](Versions/de.stryi.Vorratsuebersicht.08.01.139.apk)<br>
