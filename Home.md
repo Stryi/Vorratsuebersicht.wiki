@@ -60,7 +60,7 @@ Hier eine Liste der [Features nach Versionsnummer](https://raw.githubusercontent
   [Version 6.24](Versions/de.stryi.Vorratsuebersicht.06.24.107-Test.apk)<br>
 
 * Vorschau Version (Intern)<br>
-  [Version 8.01](Versions/de.stryi.Vorratsuebersicht.08.01.139.apk)<br>
+  [Version 8.02](Versions/de.stryi.Vorratsuebersicht.08.02.140.apk)<br>
 
 
 ### Tipps und Tricks
