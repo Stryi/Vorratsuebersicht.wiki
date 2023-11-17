@@ -60,6 +60,8 @@ Hier eine Liste der [Features nach Versionsnummer](https://raw.githubusercontent
 * für ab Android 5<br>
   [Version 6.24](Versions/de.stryi.Vorratsuebersicht.06.24.107-Test.apk)<br>
 
+* Preview Version (intern)<br>
+  [Version 8.03](Versions/de.stryi.Vorratsuebersicht.08.03.141.apk)<br>
 
 ### Tipps und Tricks
 
