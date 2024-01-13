@@ -19,19 +19,6 @@ Beispiel:
 
     /storage/0FE9-280F/Android/data/de.stryi.Vorratsuebersicht/files
 
-Hier die entsprechenden Informationen dazu.
+Somit können auch große Datenbank platzsparend auf eine SD Karte verschoben werden.
+Dies muss aber bis jetzt über Windows Explorer gemacht werden.
 
-* [Neue Anforderungen an Android App Bundle und Ziel-API-Level in 2021 ](https://android-developers.googleblog.com/2020/11/new-android-app-bundle-and-target-api.html)
-
-* [Scoped storage enforcement](https://developer.android.com/about/versions/11/privacy/storage#scoped-storage)
-
-Damit also die App auch in der Zukunft immer noch Zugriff auf
-die Datenbank hat, wird die SQLite Datenbank jetzt schon vom Verzeichnis
-
-    /storage/emulated/0/Vorratsuebersicht
-
-in das Anwendungsverzeichnis 
-
-    /storage/emulated/0/Android/data/de.stryi.Vorratsuebersicht/files
-
-verschoben.
