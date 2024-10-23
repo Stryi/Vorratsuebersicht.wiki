@@ -2,7 +2,9 @@
 
 .NET MAUI Testapps
 
-* [MauiApp2](Test/com.companyname.mauiapp2.apk)<br>
+* [MAUI Barcode Test](Test/de.stryi.VorratsuebersichtMaui.apk)<br>
+
+
 
 
 
