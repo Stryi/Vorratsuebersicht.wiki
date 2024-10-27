@@ -1,8 +1,9 @@
 ### Testprojekte
 
-.NET MAUI Testapps
+Test Apps
 
-* [Vü MAUI Barcode Test](Test/de.stryi.VorratsuebersichtMaui.apk)<br>
+* [MAUI Barcode Test](Test/de.stryi.VorratsuebersichtMaui.apk)<br>
+
 
 
 
