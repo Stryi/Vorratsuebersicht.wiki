@@ -25,6 +25,12 @@ gibt, oder falls nach dem Update Probleme mit der App aufgetreten sind.
 Ältere Versionen können aber noch Fehler haben, die in der weiteren Version behoben wurden.
 Hier eine Liste der [Features nach Versionsnummer](https://raw.githubusercontent.com/Stryi/Vorratsuebersicht/master/ReadMe%20-%20Release%20Notes.txt)
 
+* Aktuelle Version für Android 4.4 bis 14<br>
+  [Version 8.21 (148)](Versions/de.stryi.Vorratsuebersicht.08.21.148.apk)<br>
+
+* Beta Version für Android 9 bis 15+
+  [Version 9.00 (149)](Versions/de.stryi.Vorratsuebersicht.09.00.149.apk)<br>
+
 * für ab Android 4.4<br>
   [Version 8.02](Versions/de.stryi.Vorratsuebersicht.08.02.140.apk)<br>
   [Version 8.00](Versions/de.stryi.Vorratsuebersicht.08.00.138.apk)<br>
@@ -39,6 +45,7 @@ Hier eine Liste der [Features nach Versionsnummer](https://raw.githubusercontent
 
 * für ab Android 4.1<br>
   [Version 5.03](Versions/de.stryi.Vorratsuebersicht.05.03.93.apk)<br>
+
 
 * für ab Android 2.3<br>
   [Version 4.75](Versions/de.stryi.Vorratsuebersicht.04.75.91.apk)<br>
@@ -59,9 +66,6 @@ Hier eine Liste der [Features nach Versionsnummer](https://raw.githubusercontent
 
 * für ab Android 5<br>
   [Version 6.24](Versions/de.stryi.Vorratsuebersicht.06.24.107-Test.apk)<br>
-
-* Aktuelle Version<br>
-  [Version 8.21 (148)](Versions/de.stryi.Vorratsuebersicht.08.21.148.apk)<br>
 
 ### Tipps und Tricks
 
