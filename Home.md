@@ -25,10 +25,10 @@ gibt, oder falls nach dem Update Probleme mit der App aufgetreten sind.
 Ältere Versionen können aber noch Fehler haben, die in der weiteren Version behoben wurden.
 Hier eine Liste der [Features nach Versionsnummer](https://raw.githubusercontent.com/Stryi/Vorratsuebersicht/master/ReadMe%20-%20Release%20Notes.txt)
 
-* Aktuelle Version für Android 4.4 bis 14<br>
+* Aktuelle Version für Android 4.4 (API 19) bis 14 (API 34)<br>
   [Version 8.21 (148)](Versions/de.stryi.Vorratsuebersicht.08.21.148.apk)<br>
 
-* Beta Version für Android 9 bis 15+
+* Beta Version für Android 9 (API 28) bis 15+
   [Version 9.00 (149)](Versions/de.stryi.Vorratsuebersicht.09.00.149.apk)<br>
 
 * für ab Android 4.4<br>
