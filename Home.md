@@ -36,9 +36,6 @@ Hier eine Liste der [Features nach Versionsnummer](https://raw.githubusercontent
   [Version 8.00](Versions/de.stryi.Vorratsuebersicht.08.00.138.apk)<br>
   [Version 7.30](Versions/de.stryi.Vorratsuebersicht.07.30.135.apk)<br>
   [Version 7.15](Versions/de.stryi.Vorratsuebersicht.07.15.132.apk)<br>
-  [Version 7.01](Versions/de.stryi.Vorratsuebersicht.07.01.121.abAndroid4.4.apk)<br>
-  [Version 7.01](Versions/de.stryi.Vorratsuebersicht.07.01.121.abAndroid4.4.xarm.apk) (xarm)<br>
-  [Version 7.01](Versions/de.stryi.Vorratsuebersicht.07.01.121.abAndroid4.4.x86.apk) (x86)<br>
   [Version 6.29](Versions/de.stryi.Vorratsuebersicht.06.29.112.abAndroid4.4.apk)<br>
   [Version 6.29](Versions/de.stryi.Vorratsuebersicht.06.29.112.abAndroid4.4.arm.apk) (arm)<br>
   [Version 6.29](Versions/de.stryi.Vorratsuebersicht.06.29.112.abAndroid4.4.x86.apk) (x86)<br>
