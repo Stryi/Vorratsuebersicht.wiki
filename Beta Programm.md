@@ -6,7 +6,7 @@ Es empfiehlt sich vor dem Update ein Backup zu machen.
 Deaktivieren Sie in Google Play das automatische Update.
 
 * [Interner Tester ab 9.00](https://play.google.com/apps/internaltest/4701283105522683749)
-* 
+
 * [Interner Tester bis 8.21 (bitte nicht mehr verwenden)](https://play.google.com/apps/internaltest/4697556532584863618)
   
   Interne Tester sind so quasi die Mitarbeiter der App-Firma.
