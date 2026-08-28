@@ -29,7 +29,7 @@ Hier eine Liste der [Features nach Versionsnummer](https://raw.githubusercontent
   [Version 8.21 (148)](Versions/de.stryi.Vorratsuebersicht.08.21.148.apk)<br>
 
 * Beta Version für Android 9 (API 28) bis 15+ als zusätzliche App<br>
-  [Version 9.00 (150)](Versions/de.stryi.Vorratsuebersicht.09.00.150.apk)<br>
+  [Version 9.00 (153)](Versions/de.stryi.Vorratsuebersicht.09.00.153.apk)<br>
 
 * für ab Android 4.4<br>
   [Version 8.02](Versions/de.stryi.Vorratsuebersicht.08.02.140.apk)<br>
