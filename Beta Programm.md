@@ -7,6 +7,10 @@ Deaktivieren Sie in Google Play das automatische Update.
 
 * [Interner Tester ab 9.00](https://play.google.com/apps/internaltest/4701283105522683749)
 
+* [Offener Test ab 9.00](https://play.google.com/store/apps/details?id=de.stryi.vorratsuebersicht2)
+
+
+ 
 * [Interner Tester bis 8.21 (bitte nicht mehr verwenden)](https://play.google.com/apps/internaltest/4697556532584863618)
   
   Interne Tester sind so quasi die Mitarbeiter der App-Firma.
