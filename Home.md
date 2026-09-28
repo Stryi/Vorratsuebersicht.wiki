@@ -16,6 +16,46 @@
 * [Nach der Installation sind alle meine Daten weg](Alle-meine-Daten-weg)
 * [Fehler beim Zugriff auf die Datenbank](Fehler-beim-Zugriff-auf-die-Datenbank)
 
+### Freigegebenes Verzeichnis & Datenbank verschieben
+
+*Gilt für die Version ab 9.10 (166)**
+
+Standardmäßig wird die Datenbank im internen Speicher der App abgelegt.
+Wird die App deinstalliert, wird diese interne Datenbank vom Android-System gelöscht.
+
+Um Datenverlust bei einer Deinstallation zu vermeiden, kann ein „Freigegebenes Verzeichnis“
+(z.B. ein eigener Ordner im internen Speicher oder auf der SD-Karte) festgelegt werden.
+
+1. **Freigegebenes Verzeichnis festlegen:**
+
+   * Öffnen Sie in der App die „Einstellungen“ (Zahnrad-Symbol oben rechts).
+   * Tippen Sie im Bereich „Datenbanken verwalten“ auf „Freigegebenes Verzeichnis auswählen...“.
+   * Wählen Sie im System-Dateiauswähler einen Ordner aus (oder erstellen Sie einen neuen) und bestätigen Sie die Freigabe des Verzeichnisses.
+   * Bestätigen Sie gegebenenfalls die Berechtigung „Zugriff auf alle Dateien“, damit die App direkt auf die Datenbank zugreifen kann.
+
+2. **Datenbank in das freigegebene Verzeichnis verschieben:**
+
+   * Öffnen Sie erneut die „Einstellungen“ (Zahnrad-Symbol).
+   * Tippen Sie im Bereich „Datenbanken verwalten“ auf „Datenbank verschieben“.
+   * Wählen Sie die zu verschiebende Datenbank aus der Liste aus.
+   * Wählen Sie als Ziel das „Freigegebene Verzeichnis“ aus und bestätigen Sie mit „OK“.
+
+**WICHTIG!**
+
+Bitte beachten sie, dass auch andere Programm auf das Verzeichnis und somit die Datenbank zugriff haben können.
+
+Das manuelle oder maschinelle Ändern der Datenbank und ihres Inhalts (z. B. Tabellen)
+kann die App zum Absturz bringen oder den Start der App verhindern.
+Änderungen an der Datenbank sollten daher nur auf **EIGENE VERANTWORTUNG** vorgenommen werden.
+
+Bitte sorgen Sie in diesem Fall selbst für ein aktuelles **Backup**.
+
+### Aktuelle Versionen downloaden
+
+* Neue Version für Android 9 (API 28) bis 15+ als zusätzliche App<br>
+  [Version 9.13 (169)](Versions/de.stryi.Vorratsuebersicht.09.13.169.apk)<br>
+
+
 ### Ältere Versionen downloaden
 
 Für ältere Smartphones, für die es kein Update mehr im 
@@ -24,9 +64,6 @@ gibt, oder falls nach dem Update Probleme mit der App aufgetreten sind.
 
 Ältere Versionen können aber noch Fehler haben, die in der weiteren Version behoben wurden.
 Hier eine Liste der [Features nach Versionsnummer](https://raw.githubusercontent.com/Stryi/Vorratsuebersicht/master/ReadMe%20-%20Release%20Notes.txt)
-
-* Neue Version für Android 9 (API 28) bis 15+ als zusätzliche App<br>
-  [Version 9.11 (167)](Versions/de.stryi.Vorratsuebersicht.09.11.167.apk)<br>
 
 * Aktuelle Version für Android 4.4 (API 19) bis 14 (API 34)<br>
   [Version 8.21 (148)](Versions/de.stryi.Vorratsuebersicht.08.21.148.apk)<br>
