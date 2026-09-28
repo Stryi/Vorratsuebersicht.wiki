@@ -18,7 +18,7 @@
 
 ### Freigegebenes Verzeichnis & Datenbank verschieben
 
-*Gilt für die Version ab 9.10 (166)**
+*Gilt für die Version ab 9.10 (166) und ist noch experimentell*
 
 Standardmäßig wird die Datenbank im internen Speicher der App abgelegt.
 Wird die App deinstalliert, wird diese interne Datenbank vom Android-System gelöscht.
