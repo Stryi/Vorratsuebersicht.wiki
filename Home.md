@@ -18,15 +18,16 @@
 
 ### Aktuelle Versionen downloaden
 
-* Neue Versionen für Android 9 (API 28) bis 15+<br>
-  [Version 9.17 (173)](Versions/de.stryi.Vorratsuebersicht.09.17.173.apk)<br>
+* für ab Android 9 (API 28)<br>
+  [Version 9.19 (175)](Versions/de.stryi.Vorratsuebersicht.09.19.175.apk)
+    - Auswahl Einkaufsmarkt jetzt mit CheckBoxen statt Liste
     - Manuelle Mengeneingabe in Einkaufsliste jetzt möglich.
 	- Price 2 (z.B. Preis im Angebot) kann jetzt eingegeben werden.
 	- Standard Einkaufsmarkt für Neuanlage
 
   [Version 9.13 (169)](Versions/de.stryi.Vorratsuebersicht.09.13.169.apk)<br>
-    - Freigegebenes Verzeichnis als Feature (nicht im Google Play Store und weiteren Versionen enthalten!)<br>
-	- Datenbanken jetzt auch auf SD Karte anlegbar und verschiebbar<br>
+    - Freigegebenes Verzeichnis als Feature (nicht im Google Play Store und weiteren Versionen enthalten!)
+	- Datenbanken jetzt auch auf SD Karte anlegbar und verschiebbar
 	- Auswahl Kategorie und Unterkategorie in der Artikelliste jetzt getrennt.
 	- Lagerbestand löschen und umbenennen integriert
 	- Neue Spalten 'Category' und 'SubCategory' beim CSV Export 'Lagerbestand'
