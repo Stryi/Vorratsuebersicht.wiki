@@ -19,7 +19,8 @@
 ### Aktuelle Versionen downloaden
 
 * für ab Android 9 (API 28)<br>
-  [Version 9.19 (175)](Versions/de.stryi.Vorratsuebersicht.09.19.175.apk)
+  [Version 9.20 (176)](Versions/de.stryi.Vorratsuebersicht.09.20.176.apk)
+    - Grundpreis Rechner in der Einkaufsliste
     - Auswahl Einkaufsmarkt jetzt mit CheckBoxen statt Liste
     - Manuelle Mengeneingabe in Einkaufsliste jetzt möglich.
 	- Price 2 (z.B. Preis im Angebot) kann jetzt eingegeben werden.
